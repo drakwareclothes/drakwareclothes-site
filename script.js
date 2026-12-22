@@ -1,5 +1,5 @@
-// ===== EDITE AQUI: contatos, preços e produtos. Os preços são de EXEMPLO. =====
-const WHATSAPP = "19996476854", INSTAGRAM = "https://instagram.com/drakwareclothes";
+﻿// ===== EDITE AQUI: contatos, preços e produtos. Os preços são de EXEMPLO. =====
+const WHATSAPP = "5519996476854", INSTAGRAM = "https://instagram.com/drakwareclothes";
 const P = [
     { id: "preta", nome: "Classic Preta", preco: 89.9, tipos: ["basica"], desc: "Lettering universitário com coroa sobre preto. A assinatura da casa." },
     { id: "graffiti", nome: "Graffiti Branca", preco: 89.9, tipos: ["basica"], desc: "Logo em pichação sobre branco. Limpa e direta." },
