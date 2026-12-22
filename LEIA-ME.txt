@@ -1,0 +1,5 @@
+ABRIR: extraia o zip e dê dois cliques em index.html.
+EDITAR: preços, produtos e contatos ficam no começo do script.js.
+ANTES DE PUBLICAR: preços reais, WhatsApp, Instagram, medidas, tecido e políticas.
+PUBLICAR: em app.netlify.com/drop, arraste a pasta drakware.
+PAGAMENTO: não há. O pedido segue pelo WhatsApp. Pagamento online exige um serviço como Mercado Pago e um backend.
